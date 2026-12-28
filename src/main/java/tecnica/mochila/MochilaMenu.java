@@ -37,7 +37,7 @@ public class MochilaMenu extends ChestMenu {
         for (int i = 0; i < GUARDADO; i++) {
             getContainer().setItem(i, items.get(i));
         }
-        getContainer().setItem(MARCADOR, boton(new ItemStack(Items.RED_STAINED_GLASS),
+        getContainer().setItem(MARCADOR, boton(new ItemStack(Items.REDSTONE),
                 "Basurero: se borra al cerrar"));
         getContainer().setItem(MESA, boton(new ItemStack(Items.CRAFTING_TABLE), "Mesa de crafteo"));
     }
